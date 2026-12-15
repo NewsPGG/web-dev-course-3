@@ -42,7 +42,7 @@ function finishDial(addDigit) {
         update();
     }
 
-    wheel.style.transition = "transform 300ms ease-out";
+    wheel.style.transition = "transform 1000ms";
     wheel.style.transform = "rotate(0deg)";
 }
 

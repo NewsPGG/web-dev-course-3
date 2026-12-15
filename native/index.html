@@ -9,14 +9,14 @@
 </head>
 <body>
 <header class="header">
-    <h4>САМЫЙ КРУТОЙ САЙТ ДЛЯ РЕГИСТРАЦИИ</h4>
+    <p>САМЫЙ КРУТОЙ САЙТ ДЛЯ РЕГИСТРАЦИИ</p>
 </header>
 
 <main class="main">
-    <section class="card">
+    <section class="card" aria-labelledby="title">
         <h1 id="title">Вход в аккаунт</h1>
 
-        <div class="social-buttons">
+        <div class="social-buttons" aria-label="Другие способы входа">
             <button class="button button-social" type="button">Войти через MAX</button>
             <button class="button button-social" type="button">Войти через VK</button>
         </div>
@@ -25,13 +25,29 @@
 
         <form id="login-form" novalidate>
             <label class="field" for="email">Электронная почта</label>
-            <input id="email" name="email" type="email" placeholder="aaa@mail.ru">
+            <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="aaa@mail.ru"
+                    autocomplete="username"
+                    required
+                    aria-describedby="message"
+            >
 
             <label class="field" for="password">Пароль</label>
-            <input id="password" name="password" type="password" placeholder="aaabbb123">
+            <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Введите пароль"
+                    autocomplete="current-password"
+                    required
+                    aria-describedby="message"
+            >
 
-            <label class="remember">
-                <input id="remember" type="checkbox">
+            <label class="remember" for="remember">
+                <input id="remember" name="remember" type="checkbox">
                 <span>Сохранить сессию</span>
             </label>
 
@@ -42,9 +58,7 @@
 </main>
 
 <footer class="footer">
-    <a href="bestform.html">
-        Форма регистрации для самых крутых (клик)
-    </a>
+    <a href="bestform.html">Форма регистрации для самых крутых</a>
 </footer>
 </body>
 </html>
