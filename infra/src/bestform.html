@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Набор номера</title>
+    <link rel="stylesheet" href="bestform.css" />
+    <script type="module" src="bestform_sctipt.js"></script>
+  </head>
+  <body>
+    <main>
+      <section class="phone-form" aria-labelledby="phone-title">
+        <h1 class="phone-title" id="phone-title">Введите ваш номер телефона</h1>
+
+        <label for="phone-display">Набранный номер</label>
+        <input
+          id="phone-display"
+          class="phone-display"
+          type="text"
+          readonly
+          aria-label="Набранный номер телефона"
+          value="+_ (___) ___ ____"
+        />
+
+        <p id="dial-help">
+          Чтобы набрать номер, вращайте диск мышью или касанием.
+        </p>
+
+        <div
+          class="dial"
+          role="group"
+          aria-label="Дисковый номеронабиратель"
+          aria-describedby="dial-help"
+        >
+          <img
+            src="assets/digits.png"
+            alt=""
+            class="dial-digits"
+            draggable="false"
+          />
+          <img
+            src="assets/disk_phone.png"
+            alt=""
+            class="dial-layer dial-wheel"
+            draggable="false"
+          />
+          <img
+            src="assets/stopper.png"
+            alt=""
+            class="dial-layer"
+            draggable="false"
+          />
+          <div
+            class="dial-layer"
+            role="application"
+            aria-label="Область вращения диска"
+          ></div>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" disabled>Сбросить</button>
+          <button type="button" disabled>Подтвердить</button>
+        </div>
+
+        <p class="message">
+          <em>Потом мы вам, конечно, отправим СМС.</em>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="https://fun.mishasaidov.com/badux/">
+        Источник вдохновения: сайт Михаила Саидова (fun.mishasaidov.com/badux)
+      </a>
+    </footer>
+  </body>
+</html>

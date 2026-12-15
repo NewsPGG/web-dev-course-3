@@ -1,27 +1,68 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Ну типа чота крутое</title>
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Вход</title>
     <link rel="stylesheet" href="styles.css" />
-<head>
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <p>САМЫЙ КРУТОЙ САЙТ ДЛЯ РЕГИСТРАЦИИ</p>
+    </header>
 
-<body>
-    <header>шапка</header>
     <main class="main">
-        <div class="card outline">
-            <h4 class="card-header">Sing in</h4>
-            <button>Войти через MAX</button>
-            <button>Войти через ЛК ВШЭ</button>
-            <h4 class="card-header">Использовать пароль</h4>
-            <input type="email">
-            <input type="password">
-            <input type="checkbox">
-            <label>Запомнить меня</label>
-            <button>Войти</button>
-        </div>
-    </main>
-    <footer>подвал</footer>
-    </body>
+      <section class="card" aria-labelledby="title">
+        <h1 id="title">Вход в аккаунт</h1>
 
+        <div class="social-buttons" aria-label="Другие способы входа">
+          <button class="button button-social" type="button">
+            Войти через MAX
+          </button>
+          <button class="button button-social" type="button">
+            Войти через VK
+          </button>
+        </div>
+
+        <p class="divider">или через почту</p>
+
+        <form id="login-form" novalidate>
+          <label class="field" for="email">Электронная почта</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            placeholder="aaa@mail.ru"
+            autocomplete="username"
+            required
+            aria-describedby="message"
+          />
+
+          <label class="field" for="password">Пароль</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            placeholder="Введите пароль"
+            autocomplete="current-password"
+            required
+            aria-describedby="message"
+          />
+
+          <label class="remember" for="remember">
+            <input id="remember" name="remember" type="checkbox" />
+            <span>Сохранить сессию</span>
+          </label>
+
+          <button class="button button-login" type="submit">Войти</button>
+          <p id="message" class="message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="bestform.html">Форма регистрации для самых крутых</a>
+    </footer>
+  </body>
 </html>
